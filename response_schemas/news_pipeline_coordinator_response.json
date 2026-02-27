@@ -1,0 +1,70 @@
+{
+  "agent_name": "News Pipeline Coordinator",
+  "agent_id": "69a1381900c1fa2770ac9e6b",
+  "description": "Coordinates the hourly news pipeline: dispatches research, receives scored/summarized results, and routes final digest to delivery. Maintains orchestration flow between sub-agents.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "pipeline_status": "string",
+    "execution_timestamp": "string",
+    "research_summary": "string",
+    "items_found": "number",
+    "items_analyzed": "number",
+    "top_5_digest": [
+      {
+        "rank": "number",
+        "title": "string",
+        "source": "string",
+        "url": "string",
+        "category": "string",
+        "impact_score": "number",
+        "scoring_breakdown": {
+          "category_weight": "number",
+          "source_credibility": "number",
+          "recency": "number",
+          "impact_breadth": "number"
+        },
+        "summary": {
+          "what_happened": "string",
+          "why_it_matters": "string",
+          "who_it_impacts": "string"
+        }
+      }
+    ],
+    "formatted_telegram_message": "string",
+    "duplicates_removed": "number",
+    "pipeline_duration_note": "string"
+  },
+  "example_response": {
+    "pipeline_status": "sample string",
+    "execution_timestamp": "sample string",
+    "research_summary": "sample string",
+    "items_found": 0,
+    "items_analyzed": 0,
+    "top_5_digest": [
+      {
+        "rank": 0,
+        "title": "sample string",
+        "source": "sample string",
+        "url": "sample string",
+        "category": "sample string",
+        "impact_score": 0,
+        "scoring_breakdown": {
+          "category_weight": 0,
+          "source_credibility": 0,
+          "recency": 0,
+          "impact_breadth": 0
+        },
+        "summary": {
+          "what_happened": "sample string",
+          "why_it_matters": "sample string",
+          "who_it_impacts": "sample string"
+        }
+      }
+    ],
+    "formatted_telegram_message": "sample string",
+    "duplicates_removed": 0,
+    "pipeline_duration_note": "sample string"
+  }
+}

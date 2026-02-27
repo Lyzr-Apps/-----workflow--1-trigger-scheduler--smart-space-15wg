@@ -1,0 +1,36 @@
+{
+  "agent_name": "News Research Agent",
+  "agent_id": "69a137d830b61d72bfe62a25",
+  "description": "Fetches the latest AI and technology news from multiple web sources including AI blogs, tech news sites, Reddit, and research repositories. Returns raw news items with titles, sources, timestamps, and content.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "news_items": [
+      {
+        "title": "string",
+        "source": "string",
+        "url": "string",
+        "timestamp": "string",
+        "content_snippet": "string",
+        "category": "string"
+      }
+    ],
+    "search_summary": "string",
+    "sources_checked": ["string"]
+  },
+  "example_response": {
+    "news_items": [
+      {
+        "title": "sample string",
+        "source": "sample string",
+        "url": "sample string",
+        "timestamp": "sample string",
+        "content_snippet": "sample string",
+        "category": "sample string"
+      }
+    ],
+    "search_summary": "sample string",
+    "sources_checked": ["sample string"]
+  }
+}

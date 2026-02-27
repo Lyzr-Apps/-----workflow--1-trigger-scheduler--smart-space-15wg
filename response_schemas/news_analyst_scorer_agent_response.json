@@ -1,0 +1,62 @@
+{
+  "agent_name": "News Analyst & Scorer Agent",
+  "agent_id": "69a137f305e1dc532ded3ce3",
+  "description": "Filters raw news for significant AI updates across 5 categories, deduplicates against memory, applies impact scoring (1-100), selects top 5, and generates 3-bullet technical summaries.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "top_5_items": [
+      {
+        "rank": "number",
+        "title": "string",
+        "source": "string",
+        "url": "string",
+        "category": "string",
+        "impact_score": "number",
+        "scoring_breakdown": {
+          "category_weight": "number",
+          "source_credibility": "number",
+          "recency": "number",
+          "impact_breadth": "number"
+        },
+        "summary": {
+          "what_happened": "string",
+          "why_it_matters": "string",
+          "who_it_impacts": "string"
+        }
+      }
+    ],
+    "total_items_analyzed": "number",
+    "items_filtered_out": "number",
+    "duplicates_removed": "number",
+    "analysis_timestamp": "string"
+  },
+  "example_response": {
+    "top_5_items": [
+      {
+        "rank": 0,
+        "title": "sample string",
+        "source": "sample string",
+        "url": "sample string",
+        "category": "sample string",
+        "impact_score": 0,
+        "scoring_breakdown": {
+          "category_weight": 0,
+          "source_credibility": 0,
+          "recency": 0,
+          "impact_breadth": 0
+        },
+        "summary": {
+          "what_happened": "sample string",
+          "why_it_matters": "sample string",
+          "who_it_impacts": "sample string"
+        }
+      }
+    ],
+    "total_items_analyzed": 0,
+    "items_filtered_out": 0,
+    "duplicates_removed": 0,
+    "analysis_timestamp": "sample string"
+  }
+}

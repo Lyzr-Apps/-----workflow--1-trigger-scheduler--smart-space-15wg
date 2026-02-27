@@ -1,0 +1,52 @@
+{
+  "agent_name": "History Dashboard Agent",
+  "agent_id": "69a138198ac038fc1f813620",
+  "description": "Responds to user queries about past deliveries, scoring breakdowns, filtering decisions, and news trends. Searches delivery history stored in memory to surface past digests on demand.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "query_type": "string",
+    "deliveries": [
+      {
+        "delivery_timestamp": "string",
+        "items": [
+          {
+            "title": "string",
+            "category": "string",
+            "impact_score": "number",
+            "summary_what": "string",
+            "summary_why": "string",
+            "summary_who": "string",
+            "source": "string",
+            "url": "string"
+          }
+        ]
+      }
+    ],
+    "total_deliveries_found": "number",
+    "response_message": "string"
+  },
+  "example_response": {
+    "query_type": "sample string",
+    "deliveries": [
+      {
+        "delivery_timestamp": "sample string",
+        "items": [
+          {
+            "title": "sample string",
+            "category": "sample string",
+            "impact_score": 0,
+            "summary_what": "sample string",
+            "summary_why": "sample string",
+            "summary_who": "sample string",
+            "source": "sample string",
+            "url": "sample string"
+          }
+        ]
+      }
+    ],
+    "total_deliveries_found": 0,
+    "response_message": "sample string"
+  }
+}

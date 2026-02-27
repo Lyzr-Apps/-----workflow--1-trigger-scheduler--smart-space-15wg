@@ -1,0 +1,24 @@
+{
+  "agent_name": "Telegram Delivery Agent",
+  "agent_id": "69a137d9ce5947e3b71a1a34",
+  "description": "Formats the top 5 scored and summarized news items into a clean Telegram message with impact scores, category tags, and bullet-point summaries. Prepares the formatted message for Telegram delivery.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "formatted_message": "string",
+    "delivery_timestamp": "string",
+    "items_count": "number",
+    "highest_score": "number",
+    "lowest_score": "number",
+    "categories_covered": ["string"]
+  },
+  "example_response": {
+    "formatted_message": "sample string",
+    "delivery_timestamp": "sample string",
+    "items_count": 0,
+    "highest_score": 0,
+    "lowest_score": 0,
+    "categories_covered": ["sample string"]
+  }
+}
